@@ -1,0 +1,19 @@
+# tenant-competitor-catalog-watch
+
+> A typed Python service for tenant-aware competitor catalog checks and scheduled administration.
+
+## What this repository proves
+
+User outcome: Models onboarding, account controls, scheduled checks, and an observable catalog-change decision.
+Use case: SaaS catalog monitoring
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `https://api.infrai.cc`
+
+Infrai capabilities used: web.scrape, cron.create
+Runnable entry points: `scripts/demo.py`
+Verification sources: `tests/test_lifecycle.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
